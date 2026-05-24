@@ -1,0 +1,7 @@
+.claude/
+CLAUDE.local.md
+node_modules/
+.DS_Store
+*.log
+.env
+.claude/
